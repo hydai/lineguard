@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796105858466,
+  "lastUpdate": 1796108551769,
   "repoUrl": "https://github.com/hydai/lineguard",
   "entries": {
     "Benchmark": [
@@ -3870,6 +3870,55 @@ window.BENCHMARK_DATA = {
           {
             "name": "Glob pattern",
             "value": 0.07956491807714286,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "41898282+github-actions[bot]@users.noreply.github.com",
+            "name": "github-actions[bot]",
+            "username": "github-actions[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "ddfb6e0cbf99ab06fc5a10724d365a3ebe2ad580",
+          "message": "chore: prepare release 0.2.3 (#158)\n\nCo-authored-by: GitHub Actions <[email protected]>",
+          "timestamp": "2026-12-01T15:01:16+08:00",
+          "tree_id": "f93c9fb7c8aee8c6ea4dc13c8ee12fa84c40f7d2",
+          "url": "https://github.com/hydai/lineguard/commit/ddfb6e0cbf99ab06fc5a10724d365a3ebe2ad580"
+        },
+        "date": 1796108551313,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Small files (100x1KB)",
+            "value": 0.0016168833221138217,
+            "unit": "seconds"
+          },
+          {
+            "name": "Medium files (100x100KB)",
+            "value": 0.0037982434306030877,
+            "unit": "seconds"
+          },
+          {
+            "name": "Large files (10x10MB)",
+            "value": 0.03505531787333335,
+            "unit": "seconds"
+          },
+          {
+            "name": "Recursive scan",
+            "value": 0.0361168716017284,
+            "unit": "seconds"
+          },
+          {
+            "name": "Glob pattern",
+            "value": 0.0455221551367742,
             "unit": "seconds"
           }
         ]

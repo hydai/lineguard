@@ -1,4 +1,10 @@
 # Changelog
+## 0.2.3 (2026-12-01)
+
+### Fixes
+
+- update dependencies for .gitignore, symlink and config parsing fixes (#154)
+
 ## 0.2.2 (2026-11-23)
 
 ### Fixes

@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796108551769,
+  "lastUpdate": 1797258868461,
   "repoUrl": "https://github.com/hydai/lineguard",
   "entries": {
     "Benchmark": [
@@ -3919,6 +3919,55 @@ window.BENCHMARK_DATA = {
           {
             "name": "Glob pattern",
             "value": 0.0455221551367742,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "c1b305a93347397c2ca5cc82896ad974076877e1",
+          "message": "chore(deps): bump serde_json from 1.0.154 to 1.0.157 (#159)\n\nBumps [serde_json](https://github.com/serde-rs/json) from 1.0.154 to 1.0.157.\n- [Release notes](https://github.com/serde-rs/json/releases)\n- [Commits](https://github.com/serde-rs/json/compare/v1.0.154...v1.0.157)\n\n---\nupdated-dependencies:\n- dependency-name: serde_json\n  dependency-version: 1.0.157\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-14T22:33:25+08:00",
+          "tree_id": "8ed4b0ef86a1a9a8680a50a40216e9b16726e7b3",
+          "url": "https://github.com/hydai/lineguard/commit/c1b305a93347397c2ca5cc82896ad974076877e1"
+        },
+        "date": 1797258868078,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Small files (100x1KB)",
+            "value": 0.0016652975997769515,
+            "unit": "seconds"
+          },
+          {
+            "name": "Medium files (100x100KB)",
+            "value": 0.00380453866869565,
+            "unit": "seconds"
+          },
+          {
+            "name": "Large files (10x10MB)",
+            "value": 0.03484950067481482,
+            "unit": "seconds"
+          },
+          {
+            "name": "Recursive scan",
+            "value": 0.03659409532511628,
+            "unit": "seconds"
+          },
+          {
+            "name": "Glob pattern",
+            "value": 0.04586061734571429,
             "unit": "seconds"
           }
         ]
